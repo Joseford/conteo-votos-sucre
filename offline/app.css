@@ -29,3 +29,6 @@ h1{font-size:20px;margin:2px 0 4px}h2{font-size:16px;margin:10px 0 4px}
 .kit-btn{min-height:40px;padding:6px 12px}
 .vt-btns .kit-btn{font-size:16px}
 .vt-box{padding:8px;font-size:14px}
+.vt-check{border:1px solid var(--ds-hairline);border-radius:10px;padding:8px 10px;margin:8px 0;font-weight:600;background:#fff}
+.vt-check.ok{background:#dff3e0;border-color:#5fae67}
+.vt-check.over{background:#fde3e3;border-color:#d05a5a}
