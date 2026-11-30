@@ -1,4 +1,4 @@
-const C='conteo-v7';
+const C='conteo-v8';
 const CORE=['./','index.html','app.js','app.css','manifest.json','icon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>Promise.all(CORE.map(u=>fetch(u,{cache:'reload'}).then(x=>x.ok?c.put(u,x):0).catch(()=>{})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C&&k.indexOf('conteo-v')===0).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
