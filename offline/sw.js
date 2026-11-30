@@ -1,4 +1,4 @@
-const C='conteo-off-v2',M='conteo-model';
+const C='conteo-off-v3',M='conteo-model';
 self.addEventListener('install',e=>{e.waitUntil(self.skipWaiting())});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('conteo-off-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 async function model(){
